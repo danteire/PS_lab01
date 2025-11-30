@@ -1,0 +1,6 @@
+# ninja log v6
+19	133	1764498591123280337	CMakeFiles/Lab_01.dir/main.cpp.o	aa0b8d9d21ae760b
+383	460	1764498646631295259	Lab_01	b141c7cff54c797
+6	114	1764497877336750164	CMakeFiles/Lab_01.dir/win/client_win.cpp.o	c0c2cad27348012e
+6	114	1764497877336860581	CMakeFiles/Lab_01.dir/linux/client_linux.cpp.o	28c20062f2e95731
+4	383	1764498646252469601	CMakeFiles/Lab_01.dir/mac/client_mac.cpp.o	ace1b0ef6a2c664c

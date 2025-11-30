@@ -1,0 +1,3 @@
+/Users/peterseqla/CLionProjects/Programowanie Sieciowe/Lab 01/cmake-build-debug/CMakeFiles/Lab_01.dir
+/Users/peterseqla/CLionProjects/Programowanie Sieciowe/Lab 01/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/peterseqla/CLionProjects/Programowanie Sieciowe/Lab 01/cmake-build-debug/CMakeFiles/rebuild_cache.dir
